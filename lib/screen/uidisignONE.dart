@@ -48,21 +48,21 @@ class _UidisignoneState extends State<Uidisignone> {
             ),
             Row(
               children: [
-                SizedBox(
+                const SizedBox(
                   width: 10,
                 ),
                 IconButton(
                     onPressed: () {
                       Navigator.pop(context);
                     },
-                    icon: Icon(
+                    icon: const Icon(
                       Icons.arrow_back,
                       color: Colors.white,
                     )),
-                SizedBox(
+                const SizedBox(
                   width: 40,
                 ),
-                Text(
+                const Text(
                   'Additional Information',
                   style: TextStyle(color: Colors.white, fontSize: 22),
                 ),
